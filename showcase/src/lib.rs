@@ -61,7 +61,8 @@ impl Slots for Showcase {
                     .iter()
                     .map(|i| match i {
                         Item::Album(a) => a.song_count,
-                        Item::Playlist(p) => p.song_count,
+                        // An unknown count adds nothing rather than guessing.
+                        Item::Playlist(p) => p.song_count.unwrap_or(0),
                         Item::Song(_) => 1,
                         Item::Artist(_) => 0,
                     })
@@ -109,8 +110,8 @@ const MANIFEST: Manifest = Manifest {
         Row::new("page_note", RowKind::Note).on("page"),
     ],
     menu: &[
-        MenuAction { id: "song_facts", glyph: Glyph::Info, kinds: &[ItemKind::Song] },
-        MenuAction { id: "count_tracks", glyph: Glyph::Sparkle, kinds: &[ItemKind::Album, ItemKind::Playlist] },
+        MenuAction::new("song_facts", Glyph::Info, &[ItemKind::Song]),
+        MenuAction::new("count_tracks", Glyph::Sparkle, &[ItemKind::Album, ItemKind::Playlist]),
     ],
     places: &[Place::SongInfo, Place::PlayerStatus, Place::Devices],
     ..Manifest::new("fm.nori.showcase")
