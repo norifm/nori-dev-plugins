@@ -121,6 +121,13 @@
       "id": "fm.nori.showcase",
       "versions": [
         {
+          "version": "0.8.0",
+          "api": 10,
+          "released": "2026-12-13",
+          "url": "https://github.com/norifm/nori-dev-plugins/releases/download/showcase-0.8.0/showcase-0.8.0.noriplugin",
+          "sha256": "d049fbbff7f62278d28b9947d233a671c56bf8551cd38f19c07b3e4b37a398ed"
+        },
+        {
           "version": "0.7.0",
           "api": 7,
           "released": "2026-11-22",
@@ -130,7 +137,7 @@
       ],
       "name": "Showcase",
       "about": "Shows every place and kind of row a plugin can fill. It changes nothing.",
-      "source": "https://github.com/norifm/nori-dev-plugins/tree/showcase-0.7.0/showcase",
+      "source": "https://github.com/norifm/nori-dev-plugins/tree/showcase-0.8.0/showcase",
       "points": [
         "lifecycle",
         "slots"
@@ -143,7 +150,8 @@
       ],
       "net": [],
       "readme": "https://raw.githubusercontent.com/norifm/nori-dev-plugins/main/showcase/README.md",
-      "icon": "https://raw.githubusercontent.com/norifm/nori-dev-plugins/main/showcase/icon.png"
+      "icon": "https://raw.githubusercontent.com/norifm/nori-dev-plugins/main/showcase/icon.png",
+      "category": "other"
     },
     {
       "id": "fm.nori.speaker",
