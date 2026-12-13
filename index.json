@@ -44,6 +44,13 @@
       "id": "fm.nori.playback",
       "versions": [
         {
+          "version": "0.8.0",
+          "api": 10,
+          "released": "2026-12-13",
+          "url": "https://github.com/norifm/nori-dev-plugins/releases/download/playback-0.8.0/playback-0.8.0.noriplugin",
+          "sha256": "5c10969a5229a241e825242137be324e6085026990e3bf019bc4527e01fca6e5"
+        },
+        {
           "version": "0.7.1",
           "api": 7,
           "released": "2026-11-22",
@@ -60,7 +67,7 @@
       ],
       "name": "Speed and pitch",
       "about": "Playback speed and pitch, skipping silence, and what previous does.",
-      "source": "https://github.com/norifm/nori-dev-plugins/tree/playback-0.7.1/playback",
+      "source": "https://github.com/norifm/nori-dev-plugins/tree/playback-0.8.0/playback",
       "points": [
         "lifecycle"
       ],
