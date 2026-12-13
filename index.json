@@ -4,6 +4,13 @@
       "id": "fm.nori.orbit",
       "versions": [
         {
+          "version": "0.8.0",
+          "api": 10,
+          "released": "2026-12-13",
+          "url": "https://github.com/norifm/nori-dev-plugins/releases/download/orbit-0.8.0/orbit-0.8.0.noriplugin",
+          "sha256": "dc4ad682ac65c24ac0e3d5b9dd6adf77b90d21f2e8ce2e07f0e2d6260a091cb3"
+        },
+        {
           "version": "0.7.1",
           "api": 7,
           "released": "2026-11-22",
@@ -20,7 +27,7 @@
       ],
       "name": "Orbit",
       "about": "The music circles your head. Best on headphones.",
-      "source": "https://github.com/norifm/nori-dev-plugins/tree/orbit-0.7.1/orbit",
+      "source": "https://github.com/norifm/nori-dev-plugins/tree/orbit-0.8.0/orbit",
       "points": [
         "sound-stage"
       ],
