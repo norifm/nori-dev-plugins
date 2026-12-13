@@ -86,6 +86,13 @@
       "id": "fm.nori.remote-switch",
       "versions": [
         {
+          "version": "0.3.0",
+          "api": 10,
+          "released": "2026-12-13",
+          "url": "https://github.com/norifm/nori-dev-plugins/releases/download/remote-switch-0.3.0/remote-switch-0.3.0.noriplugin",
+          "sha256": "a3e7890d921236425c3c7604e34b7420b66534f6864d781d95fd4b7e840a267e"
+        },
+        {
           "version": "0.2.0",
           "api": 7,
           "released": "2026-11-22",
@@ -95,7 +102,7 @@
       ],
       "name": "Remote switch",
       "about": "Remote control and jams, switched off from Playing on without changing your setting.",
-      "source": "https://github.com/norifm/nori-dev-plugins/tree/remote-switch-0.2.0/remote-switch",
+      "source": "https://github.com/norifm/nori-dev-plugins/tree/remote-switch-0.3.0/remote-switch",
       "points": [
         "lifecycle"
       ],
@@ -107,7 +114,8 @@
       ],
       "net": [],
       "readme": "https://raw.githubusercontent.com/norifm/nori-dev-plugins/main/remote-switch/README.md",
-      "icon": "https://raw.githubusercontent.com/norifm/nori-dev-plugins/main/remote-switch/icon.png"
+      "icon": "https://raw.githubusercontent.com/norifm/nori-dev-plugins/main/remote-switch/icon.png",
+      "category": "other"
     },
     {
       "id": "fm.nori.showcase",
